@@ -1,0 +1,6 @@
+# Example prize format (one per line)
+# email:password
+# Do NOT put real accounts in this file if you share the zip.
+# Use the Admin panel "Add Prizes" instead.
+user1@example.com:examplepass1
+user2@example.com:examplepass2

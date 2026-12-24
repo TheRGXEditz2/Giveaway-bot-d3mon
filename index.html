@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>D3MONAG Giveaways</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="logo">⛧ D3MONAG ⛧</div>
+      <div class="subtitle">OFFICIAL GIVEAWAYS</div>
+    </div>
+
+    <div id="userInfo" class="card" style="text-align:center; margin-bottom:20px;">
+      <div style="font-size:13px; color:var(--muted);">Loading...</div>
+    </div>
+
+    <div class="section-title">🔥 Active Giveaways</div>
+    <div id="giveawayList">
+      <div class="empty">
+        <div class="empty-icon">⏳</div>
+        <div>Loading giveaways...</div>
+      </div>
+    </div>
+
+    <div style="margin-top:24px;">
+      <button class="btn btn-secondary" onclick="openBot()">
+        Open Bot for Full Features
+      </button>
+    </div>
+  </div>
+
+  <div class="status-bar" id="statusBar">
+    D3MONAG • Secure Rewards
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
